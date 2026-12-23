@@ -292,11 +292,6 @@
     .subgroup {
       margin-top:32px;
     }
-    .manuscript-intro {
-      font-size:13px;
-      color:var(--muted);
-      margin:15px 0 0;
-    }
     .talk-group+.talk-group {
       margin-top:31px;
     }
@@ -628,13 +623,21 @@
         <li class="paper">
           <span class="paper-number" aria-hidden="true">01</span>
           <div>
+            <h4>Phase Transitions for Inhomogeneous Long-Range First-Passage Percolation in a Random Vertex Environment</h4>
+            <p class="authors">With Shirshendu Chatterjee and Partha S. Dey</p>
+            <p class="publication-meta"><a href="https://arxiv.org/abs/2612.37068">arXiv:2612.37068</a></p>
+          </div>
+        </li>
+        <li class="paper">
+          <span class="paper-number" aria-hidden="true">02</span>
+          <div>
             <h4>Mean-field Fluctuations for First-Passage Percolation with Symmetric Kernels</h4>
             <p class="authors">With Partha S. Dey</p>
             <p class="publication-meta"><a href="https://arxiv.org/abs/2611.17234">arXiv:2611.17234</a></p>
           </div>
         </li>
         <li class="paper">
-          <span class="paper-number" aria-hidden="true">02</span>
+          <span class="paper-number" aria-hidden="true">03</span>
           <div>
             <h4>The Keller–Segel Model for Chemotaxis on Metapopulation Graphs and Graphons</h4>
             <p class="authors">With Yefei Zhang, Yuxuan Zhao, and Daniel B. Cooney</p>
@@ -642,7 +645,7 @@
           </div>
         </li>
         <li class="paper">
-          <span class="paper-number" aria-hidden="true">03</span>
+          <span class="paper-number" aria-hidden="true">04</span>
           <div>
             <h4>Inhomogeneous Long-Range First-Passage Percolation in a Random Vertex Environment</h4>
             <p class="authors">With Shirshendu Chatterjee and Partha S. Dey</p>
@@ -650,7 +653,7 @@
           </div>
         </li>
         <li class="paper">
-          <span class="paper-number" aria-hidden="true">04</span>
+          <span class="paper-number" aria-hidden="true">05</span>
           <div>
             <h4>Phase Transition and Fluctuation Results for First-Passage Percolation on Spread-Out Cycle Graphs</h4>
             <p class="authors">With Partha S. Dey</p>
@@ -658,7 +661,7 @@
           </div>
         </li>
         <li class="paper">
-          <span class="paper-number" aria-hidden="true">05</span>
+          <span class="paper-number" aria-hidden="true">06</span>
           <div>
             <h4>First-Passage Percolation on Spread-Out Line Graphs: Microscopic Regime</h4>
             <p class="authors">With Partha S. Dey</p>
@@ -666,7 +669,7 @@
           </div>
         </li>
         <li class="paper">
-          <span class="paper-number" aria-hidden="true">06</span>
+          <span class="paper-number" aria-hidden="true">07</span>
           <div>
             <h4>Energy landscape of the two-component Curie–Weiss–Potts model with three spins</h4>
             <p class="publication-meta"><a href="https://doi.org/10.1007/s10955-022-02936-0"><em>Journal of Statistical Physics</em> 188, Article 15 (2022)</a></p>
@@ -675,29 +678,20 @@
       </ol>
       <!-- 준비 중인 원고: 항목을 지울 때는 해당 <li>부터 </li>까지 삭제하세요. -->
       <div class="group-heading subgroup"><h3 class="group-title">Manuscripts in preparation</h3></div>
-      <p class="manuscript-intro">Drafts are available upon request where indicated.</p>
-      <ol class="paper-list" start="7">
-        <li class="paper">
-          <span class="paper-number" aria-hidden="true">07</span>
-          <div>
-            <h4>Phase Transitions for Inhomogeneous Long-Range First-Passage Percolation in a Random Vertex Environment</h4>
-            <p class="authors">With Shirshendu Chatterjee and Partha S. Dey</p>
-            <p class="publication-meta">In preparation <span aria-hidden="true">·</span> Draft available upon request</p>
-          </div>
-        </li>
+      <ol class="paper-list" start="8">
         <li class="paper">
           <span class="paper-number" aria-hidden="true">08</span>
           <div>
-            <h4>Mean-Field Last Passage Percolation: Binary Sparse Regime</h4>
-            <p class="authors">With Partha S. Dey and Greg Terlov</p>
+            <h4>Finite-Wavelength Pattern Formation and Abundance in a Graphon Metapopulation Model with Aggregation</h4>
+            <p class="authors">With Yefei Zhang, Yuxuan Zhao, Daniel B. Cooney, and Denis D. Patterson</p>
             <p class="publication-meta">In preparation</p>
           </div>
         </li>
         <li class="paper">
           <span class="paper-number" aria-hidden="true">09</span>
           <div>
-            <h4>Finite-Wavelength Pattern Formation and Abundance in a Graphon Metapopulation Model with Aggregation</h4>
-            <p class="authors">With Yefei Zhang, Yuxuan Zhao, Daniel B. Cooney, and Denis D. Patterson</p>
+            <h4>Mean-Field Last Passage Percolation: Binary Sparse Regime</h4>
+            <p class="authors">With Partha S. Dey and Greg Terlov</p>
             <p class="publication-meta">In preparation</p>
           </div>
         </li>
@@ -769,7 +763,7 @@
   </section>
 
 </main>
-<footer><div class="wrap footer-row"><div class="footer-left"><span>Last updated December 22, 2026</span></div><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap footer-row"><div class="footer-left"><span>Last updated December 23, 2026</span></div><a href="#top">Back to top ↑</a></div></footer>
 <script>
   // Renumber visible papers after an entry is removed.
   document.querySelectorAll('.paper-number').forEach((number, i) => {number.textContent = String(i + 1).padStart(2, '0');});
